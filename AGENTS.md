@@ -62,6 +62,8 @@ Commit terakhir sebelum perubahan sesi ini: `28b4989`.
 - `bf46ae5` menambah `C# (Unity)` di Profile dan Skills serta `Unity 6` di Tools, baik di `src/pages/cv.astro` maupun `cv.template.html`, lalu PDF di-generate ulang.
 - `28b4989` menghapus bagian ECC dari CV agar PDF kembali satu halaman.
 - `8db4f25` menambahkan poin pengalaman tentang pengelolaan data mahasiswa dan pemantauan layanan pembelajaran pada Research Assistant, serta dashboard admin sekolah pada Web Developer Intern. Perubahan diterapkan di halaman CV bilingual dan PDF Inggris. Template PDF dirapatkan sedikit agar tetap satu halaman.
+- `47c7738` memindahkan poin data mahasiswa ke urutan pertama di Research Assistant.
+- `8f931da` menyatukan Work Project dan Individual Project menjadi satu bagian **Projects** di Home, `/projects`, halaman legacy `/individual-project`, dan sidebar. Urutan memakai `src/lib/project-order.ts` (kategori lalu order), sehingga dua project game berada paling bawah: `game-geometri` lalu `riverbend`. URL detail lama dipertahankan dan breadcrumb kembali ke `/projects`.
 
 ## Data project saat ini
 
