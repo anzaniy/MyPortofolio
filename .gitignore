@@ -23,3 +23,6 @@ pnpm-debug.log*
 
 # Graphify (generated)
 graphify-out/
+
+# Superpowers scratch
+.superpowers/
