@@ -53,13 +53,15 @@ Thumbnail kartu ada di `public/images/projects/thumbs/` (webp 480x270), dipakai 
 
 ## Riwayat pekerjaan
 
-Commit terakhir: `bf46ae5`.
+Commit terakhir sebelum perubahan sesi ini: `28b4989`.
 
 - `5934b74` Cloudflare Web Analytics dipasang di `src/layouts/BaseLayout.astro` (token beacon publik, bukan rahasia). Hostname di dashboard: `anzaniy.github.io`.
 - `accaae5` dan `8d4a8f3` perbaikan CV: jabatan organisasi menjadi "Head of Cadre Development" (ID: Kepala Bidang Kaderisasi), bagian Multimedia dihapus dari halaman CV dan PDF. PDF di-generate ulang.
 - `42e9947` menambah Riverbend ke Individual Project plus sistem badge stack. Field `language` diganti `badge` di schema dan semua frontmatter. Referensi `project.data.language` di `index.astro`, `projects.astro`, `individual-project.astro`, dan `ProjectDetail.astro` sudah diganti `project.data.badge`.
 - `28219ad` dokumentasi Riverbend memakai 6 screenshot asli dari itch.io (`riverbend-1..6.png` + thumb webp). Isi halaman detail diisi Ringkasan, Fitur, dan Status. Placeholder lama sudah tertimpa.
 - `bf46ae5` menambah `C# (Unity)` di Profile dan Skills serta `Unity 6` di Tools, baik di `src/pages/cv.astro` maupun `cv.template.html`, lalu PDF di-generate ulang.
+- `28b4989` menghapus bagian ECC dari CV agar PDF kembali satu halaman.
+- `8db4f25` menambahkan poin pengalaman tentang pengelolaan data mahasiswa dan pemantauan layanan pembelajaran pada Research Assistant, serta dashboard admin sekolah pada Web Developer Intern. Perubahan diterapkan di halaman CV bilingual dan PDF Inggris. Template PDF dirapatkan sedikit agar tetap satu halaman.
 
 ## Data project saat ini
 
