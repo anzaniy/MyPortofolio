@@ -1,7 +1,7 @@
 ---
 import Dual from "../Dual.astro";
 
-const { title, titleId, subtitle, subtitleId } = Astro.props;
+const { title, titleId, subtitle, subtitleId, href } = Astro.props;
 ---
 
 <div class="flex">
@@ -10,7 +10,13 @@ const { title, titleId, subtitle, subtitleId } = Astro.props;
     <span class="education__line bg-primary block h-full w-[2px] translate-x-[7px]"></span>
   </div>
   <div class="experience__data bd-grid px-5">
-    <h3 class="font-semibold mb-1"><Dual en={title} id={titleId ?? title} /></h3>
+    <h3 class="font-semibold mb-1">
+      {href ? (
+        <a href={href} class="link link-hover"><Dual en={title} id={titleId ?? title} /></a>
+      ) : (
+        <Dual en={title} id={titleId ?? title} />
+      )}
+    </h3>
     <span class="font-light text-sm"><Dual en={subtitle} id={subtitleId ?? subtitle} /></span>
     <p class="my-2 text-justify">
       <slot />
